@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>PM Internship AI Connect - Personalized Internship Recommendations</title>
+    <meta name="description" content="Personalized internship recommendations for every student. Connect with the right opportunities through AI-powered matching."/>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com"/>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css"/>
+</head>
+<body class="font-inter smooth-scroll">
+
+   <!-- Header -->
+<header class="hero-bg min-h-screen flex flex-col">
+   
+   <!-- Navigation Bar -->
+<!-- Navigation Bar -->
+<!-- Navigation Bar -->
+<nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-white bg-opacity-95 backdrop-blur-md shadow-lg transition-transform duration-300 z-index-100">
+  <div class="container mx-auto px-6 lg:px-12 flex justify-between items-center h-16">
+      <!-- Logo -->
+      <div class="text-primary-blue font-bold text-2xl font-poppins tracking-wide">
+          PM Internship AI Connect
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex space-x-6 items-center">
+          <a href="#home" class="nav-link text-primary-blue font-bold px-3 py-2 rounded hover:bg-primary-blue hover:text-white transition-all duration-300">Home</a>
+          <a href="#features" class="nav-link text-primary-blue font-bold px-3 py-2 rounded hover:bg-primary-blue hover:text-white transition-all duration-300">Features</a>
+          <a href="#about" class="nav-link text-primary-blue font-bold px-3 py-2 rounded hover:bg-primary-blue hover:text-white transition-all duration-300">About</a>
+          <a href="#help" class="nav-link text-primary-blue font-bold px-3 py-2 rounded hover:bg-primary-blue hover:text-white transition-all duration-300">Help</a>
+          <a href="#contact" class="nav-link text-primary-blue font-bold px-3 py-2 rounded hover:bg-primary-blue hover:text-white transition-all duration-300">Contact</a>
+      </div>
+
+      <!-- Login Button -->
+      <div class="hidden md:block">
+          <a href="#login" class="bg-primary-blue hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">Login / Sign Up</a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden text-primary-blue">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+      </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="mobile-menu md:hidden bg-white bg-opacity-95 backdrop-blur-md shadow-lg transition-all duration-300">
+      <div class="px-6 py-4 space-y-4">
+          <a href="#home" class="nav-link-mobile block text-primary-blue font-bold hover:bg-primary-blue hover:text-white rounded px-3 py-2 transition-all duration-300">Home</a>
+          <a href="#features" class="nav-link-mobile block text-primary-blue font-bold hover:bg-primary-blue hover:text-white rounded px-3 py-2 transition-all duration-300">Features</a>
+          <a href="#about" class="nav-link-mobile block text-primary-blue font-bold hover:bg-primary-blue hover:text-white rounded px-3 py-2 transition-all duration-300">About</a>
+          <a href="#help" class="nav-link-mobile block text-primary-blue font-bold hover:bg-primary-blue hover:text-white rounded px-3 py-2 transition-all duration-300">Help</a>
+          <a href="#contact" class="nav-link-mobile block text-primary-blue font-bold hover:bg-primary-blue hover:text-white rounded px-3 py-2 transition-all duration-300">Contact</a>
+          <a href="#login" class="block bg-primary-blue hover:bg-blue-700 text-white text-center font-bold py-2 px-6 rounded-full transition-all duration-300">Login / Sign Up</a>
+      </div>
+  </div>
+</nav>
+
+
+
+
+    <!-- Hero Content -->
+    <div id="home" class="flex-1 flex items-center justify-center px-6 lg:px-12 text-center">
+        <div class="text-white max-w-4xl space-y-6">
+            <h2 class="text-4xl lg:text-6xl font-bold font-poppins leading-tight">Personalized Internship Recommendations</h2>
+            <p class="text-xl lg:text-2xl text-gray-200">For Every Student</p>
+            <p class="text-lg lg:text-xl text-gray-300 max-w-2xl mx-auto">
+                Connect with the perfect internship opportunities through AI-powered matching. Find your ideal career path with personalized recommendations.
+            </p>
+            <div class="flex justify-center gap-4 flex-wrap">
+                <button onclick="scrollToSection('user-selection')" class="bg-accent-green hover:bg-green-600 text-white font-semibold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">Get Started Now</button>
+                <a href="#login" class="bg-white hover:bg-gray-100 text-primary-blue font-semibold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">Login / Sign Up</a>
+            </div>
+        </div>
+    </div>
+</header>
+
+
+    <!-- User Selection Section -->
+    <section id="user-selection" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold font-poppins text-gray-800 mb-6">Choose Your Path</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Select whether you're a student looking for internships or a company offering opportunities
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Student Card -->
+                <div id="student-card" class="bg-white rounded-2xl p-8 shadow-lg card-hover cursor-pointer border-2 border-transparent hover:border-primary-blue">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold font-poppins text-gray-800 mb-4">Student</h3>
+                        <p class="text-gray-600 mb-6">
+                            Looking for the perfect internship? Get personalized recommendations based on your skills, interests, and career goals.
+                        </p>
+                        <button class="bg-primary-blue hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-full transition-all duration-300">Find Internships</button>
+                    </div>
+                </div>
+
+                <!-- Company Card -->
+                <div id="company-card" class="bg-white rounded-2xl p-8 shadow-lg card-hover cursor-pointer border-2 border-transparent hover:border-primary-green">
+                    <div class="text-center">
+                        <div class="w-20 h-20 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-6">
+                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold font-poppins text-gray-800 mb-4">Company</h3>
+                        <p class="text-gray-600 mb-6">
+                            Ready to find talented interns? Post opportunities and connect with qualified students who match your requirements.
+                        </p>
+                        <button class="bg-primary-green hover:bg-green-700 text-white font-semibold py-3 px-6 rounded-full transition-all duration-300">Post Opportunities</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+ 
+
+    <!-- Features Section -->
+<section id="features" class="py-20 bg-white">
+    <div class="container mx-auto px-6 lg:px-12">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl lg:text-5xl font-bold font-poppins text-gray-800 mb-6">Platform Features</h2>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                Discover the powerful features designed to connect students with perfect internship opportunities
+            </p>
+        </div>
+
+        <!-- Student Features -->
+        <section id="student-features" class="mb-20">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl font-bold font-poppins text-gray-800">Student Features</h3>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Profile Editing -->
+                <div class="feature-card bg-white border border-gray-200 rounded-xl p-6 shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="feature-icon bg-primary-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fas fa-user-edit"></i>
+                    </div>
+                    <h3 class="feature-title text-lg font-bold text-center text-gray-800 mb-2">Profile Editing</h3>
+                    <p class="feature-description text-sm text-center text-gray-600 leading-relaxed">Update your education, skills, and interests to get better internship matches.</p>
+                </div>
+
+                <!-- Saved Internships -->
+                <div class="feature-card bg-white border border-gray-200 rounded-xl p-6 shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="feature-icon bg-primary-green text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fas fa-bookmark"></i>
+                    </div>
+                    <h3 class="feature-title text-lg font-bold text-center text-gray-800 mb-2">Saved Internships</h3>
+                    <p class="feature-description text-sm text-center text-gray-600 leading-relaxed">Bookmark internships to review or apply later with one click.</p>
+                </div>
+
+                <!-- Search & Filter -->
+                <div class="feature-card bg-white border border-gray-200 rounded-xl p-6 shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="feature-icon bg-accent-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3 class="feature-title text-lg font-bold text-center text-gray-800 mb-2">Search & Filter</h3>
+                    <p class="feature-description text-sm text-center text-gray-600 leading-relaxed">Find internships by location, duration, or stipend with advanced filters.</p>
+                </div>
+
+                <!-- Feedback Form -->
+                <div class="feature-card bg-white border border-gray-200 rounded-xl p-6 shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="feature-icon bg-accent-green text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fas fa-comment-dots"></i>
+                    </div>
+                    <h3 class="feature-title text-lg font-bold text-center text-gray-800 mb-2">Feedback Form</h3>
+                    <p class="feature-description text-sm text-center text-gray-600 leading-relaxed">Rate internships and share feedback to help other students.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Company Features -->
+        <section id="company-features">
+            <div class="text-center mb-8">
+                <h3 class="text-2xl font-bold font-poppins text-gray-800">Company Features</h3>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Internship Dashboard -->
+                <div class="feature-card bg-white border border-gray-200 rounded-xl p-6 shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="feature-icon bg-primary-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3 class="feature-title text-lg font-bold text-center text-gray-800 mb-2">Internship Dashboard</h3>
+                    <p class="feature-description text-sm text-center text-gray-600 leading-relaxed">Manage and review posted internships and applications in one place.</p>
+                </div>
+
+                <!-- Profile Verification -->
+                <div class="feature-card bg-white border border-gray-200 rounded-xl p-6 shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="feature-icon bg-primary-green text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title text-lg font-bold text-center text-gray-800 mb-2">Profile Verification</h3>
+                    <p class="feature-description text-sm text-center text-gray-600 leading-relaxed">Build trust by verifying company details and credentials.</p>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="feature-card bg-white border border-gray-200 rounded-xl p-6 shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="feature-icon bg-accent-blue text-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4 text-2xl">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 class="feature-title text-lg font-bold text-center text-gray-800 mb-2">Contact Form</h3>
+                    <p class="feature-description text-sm text-center text-gray-600 leading-relaxed">Enable direct communication with interested students.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</section>
+
+
+    <!-- About Section ("How It Works") -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold font-poppins text-gray-800 mb-6">How It Works</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Our AI-powered platform makes finding the perfect internship match simple and efficient
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-6xl mx-auto">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-white">1</span>
+                    </div>
+                    <h3 class="text-xl font-semibold font-poppins text-gray-800 mb-4">Create Profile</h3>
+                    <p class="text-gray-600">Build your comprehensive profile with skills, interests, academic background, and career aspirations.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-accent-green rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-white">2</span>
+                    </div>
+                    <h3 class="text-xl font-semibold font-poppins text-gray-800 mb-4">AI Recommendations</h3>
+                    <p class="text-gray-600">Our advanced AI analyzes your profile and matches you with the most suitable internship opportunities.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-blue rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-white">3</span>
+                    </div>
+                    <h3 class="text-xl font-semibold font-poppins text-gray-800 mb-4">Demand vs Supply</h3>
+                    <p class="text-gray-600">Real-time analysis of market demand and available opportunities ensures optimal matching for both parties.</p>
+                </div>
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-primary-green rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-white">4</span>
+                    </div>
+                    <h3 class="text-xl font-semibold font-poppins text-gray-800 mb-4">Video Tutorials</h3>
+                    <p class="text-gray-600">Access comprehensive video guides to maximize your internship experience and career development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="py-20 bg-gradient-to-r from-primary-blue to-primary-green">
+        <div class="container mx-auto px-6 lg:px-12 text-center">
+            <h2 class="text-4xl lg:text-5xl font-bold font-poppins text-white mb-6">Ready to Start Your Journey?</h2>
+            <p class="text-xl mb-12 max-w-2xl mx-auto" style="color: #060606; font-weight: 600; font-size: 20px;">Join thousands of students and companies who have found their perfect match through our platform.</p>
+            <button onclick="scrollToSection('user-selection')" class="bg-white hover:bg-gray-100 text-primary-blue font-semibold py-4 px-8 rounded-full text-lg transition-all duration-300 transform hover:scale-105 shadow-lg">Get Started Now</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12" >
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <h3 class="text-2xl font-bold font-poppins mb-4">PM Internship AI Connect</h3>
+                    <p class="text-gray-300 mb-6 max-w-md">Empowering students and companies to find the perfect internship matches through AI-powered recommendations.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-colors duration-300"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold font-poppins mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#features" class="text-gray-300 hover:text-white transition-colors duration-300">Features</a></li>
+                        <li><a href="#about" class="text-gray-300 hover:text-white transition-colors duration-300">About</a></li>
+                        <li><a href="#help" class="text-gray-300 hover:text-white transition-colors duration-300">Help</a></li>
+                        <li><a href="#contact" class="text-gray-300 hover:text-white transition-colors duration-300">Contact</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold font-poppins mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">FAQ</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">Tutorials</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">Documentation</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition-colors duration-300">Support Center</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 PM Internship AI Connect. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
